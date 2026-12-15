@@ -1,4 +1,5 @@
-# Project Features
+## T-01: View Real-Time Dashboard
 
-## HR Supervision Platform
-A platform for managing HR-related activities.
+- Display student information.
+- Display available job information.
+- Update dashboard data in real time
